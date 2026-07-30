@@ -1,0 +1,130 @@
+{
+  "Book": [
+    {
+      "ISBN": "978-0132350884",
+      "title": "Clean Code",
+      "year": "2008",
+      "published_by": "Prentice Hall",
+      "previous_edition": null,
+      "price": 42.99,
+      "quantity": 5,
+      "available_quantity": 5
+    },
+    {
+      "ISBN": "978-0201616224",
+      "title": "The Pragmatic Programmer",
+      "year": "1999",
+      "published_by": "Addison-Wesley",
+      "previous_edition": null,
+      "price": 39.95,
+      "quantity": 5,
+      "available_quantity": 5
+    },
+    {
+      "ISBN": "ISBN123",
+      "title": "Test Book",
+      "year": "2026",
+      "published_by": "TestPub",
+      "previous_edition": null,
+      "price": 19.99,
+      "quantity": 5,
+      "available_quantity": 5
+    }
+  ],
+  "Publisher": [
+    {
+      "name": "Prentice Hall",
+      "phone": "+1-800-282-0693",
+      "city": "Upper Saddle River"
+    },
+    {
+      "name": "Addison-Wesley",
+      "phone": "+1-800-822-6339",
+      "city": "Boston"
+    },
+    {
+      "name": "TestPub",
+      "phone": "123",
+      "city": "TestCity"
+    },
+    {
+      "name": "raman",
+      "phone": "ram",
+      "city": "haridwar"
+    }
+  ],
+  "Student": [
+    {
+      "student_id": "STU101",
+      "name": "Alex Johnson",
+      "email": "alex.johnson@university.edu",
+      "phone": "555-0192"
+    },
+    {
+      "student_id": "STU102",
+      "name": "Samantha Lee",
+      "email": "samantha.lee@university.edu",
+      "phone": "555-0143"
+    },
+    {
+      "student_id": "STU103",
+      "name": "David Smith",
+      "email": "david.smith@university.edu",
+      "phone": "555-0188"
+    }
+  ],
+  "Librarian": [
+    {
+      "librarian_id": "LIB101",
+      "name": "Eleanor Vance",
+      "email": "eleanor.vance@library.org",
+      "phone": "555-0201",
+      "shift": "Morning (8 AM - 4 PM)"
+    },
+    {
+      "librarian_id": "LIB102",
+      "name": "Marcus Wright",
+      "email": "marcus.wright@library.org",
+      "phone": "555-0202",
+      "shift": "Evening (4 PM - 12 AM)"
+    }
+  ],
+  "User": [
+    {
+      "username": "admin",
+      "password": "admin123",
+      "role": "Admin",
+      "name": "System Administrator"
+    },
+    {
+      "username": "librarian",
+      "password": "password123",
+      "role": "Librarian",
+      "name": "Head Librarian"
+    }
+  ],
+  "Issue": [
+    {
+      "issue_id": "ISS101",
+      "student_id": "STU104",
+      "student_name": "Issue Tester",
+      "isbn": "978-9999999999",
+      "book_title": "Issue Test Book",
+      "issue_date": "2026-07-30",
+      "due_date": "2026-08-13",
+      "return_date": "2026-07-30",
+      "status": "Returned"
+    },
+    {
+      "issue_id": "ISS102",
+      "student_id": "STU104",
+      "student_name": "Issue Tester",
+      "isbn": "978-9999999999",
+      "book_title": "Issue Test Book",
+      "issue_date": "2026-07-30",
+      "due_date": "2026-08-13",
+      "return_date": "2026-07-30",
+      "status": "Returned"
+    }
+  ]
+}
